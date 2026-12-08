@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 230" width="920" height="230" role="img" aria-label="ArgonMesh — Autonomous A2A &amp; Post-Quantum Protocol Infrastructure">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090E"/>
+      <stop offset="55%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#071521"/>
+    </linearGradient>
+    <linearGradient id="argonText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="920" height="230" rx="16" fill="url(#bgGrad)"/>
+  <rect width="920" height="230" rx="16" fill="url(#grid)"/>
+  <rect x="1.5" y="1.5" width="917" height="227" rx="14.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Argon (Ar-18) Hexagonal Cryptographic Mesh Emblem -->
+  <g transform="translate(52, 43)">
+    <rect width="144" height="144" rx="26" fill="#090F1C" stroke="#1E293B" stroke-width="1.5"/>
+    <polygon points="72,22 115,47 115,97 72,122 29,97 29,47" stroke="#38BDF8" stroke-width="2.6" fill="#0EA5E9" fill-opacity="0.08"/>
+    <polygon points="72,42 98,57 98,87 72,102 46,87 46,57" stroke="#10B981" stroke-width="1.4" stroke-dasharray="3 3" fill="none" stroke-opacity="0.75"/>
+    <line x1="72" y1="22" x2="72" y2="72" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.7"/>
+    <line x1="115" y1="47" x2="72" y2="72" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.7"/>
+    <line x1="115" y1="97" x2="72" y2="72" stroke="#10B981" stroke-width="1.8" stroke-opacity="0.8"/>
+    <line x1="72" y1="122" x2="72" y2="72" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.7"/>
+    <line x1="29" y1="97" x2="72" y2="72" stroke="#10B981" stroke-width="1.8" stroke-opacity="0.8"/>
+    <line x1="29" y1="47" x2="72" y2="72" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.7"/>
+    <circle cx="72" cy="72" r="9.5" fill="#10B981"/>
+    <circle cx="72" cy="22" r="5" fill="#38BDF8"/>
+    <circle cx="115" cy="47" r="5" fill="#38BDF8"/>
+    <circle cx="115" cy="97" r="5" fill="#10B981"/>
+    <circle cx="72" cy="122" r="5" fill="#38BDF8"/>
+    <circle cx="29" cy="97" r="5" fill="#10B981"/>
+    <circle cx="29" cy="47" r="5" fill="#38BDF8"/>
+    <text x="72" y="137" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">Ar-18 · PQC MESH</text>
+  </g>
+
+  <!-- Status Pill -->
+  <g transform="translate(226, 38)">
+    <rect width="424" height="26" rx="13" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+    <circle cx="16" cy="13" r="4.5" fill="#10B981"/>
+    <text x="29" y="17" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">A2A v1.0.1 · MCP · FIPS 205 SLH-DSA-SHA2-128f + ED25519</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="226" y="106" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">
+    Argon<tspan fill="url(#argonText)">Mesh</tspan>
+  </text>
+
+  <text x="226" y="136" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">
+    Inert, incorruptible Agent-to-Agent (A2A) &amp; Hybrid Post-Quantum Protocol Infrastructure
+  </text>
+
+  <!-- Verification Strip -->
+  <g transform="translate(226, 158)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="0" y="0" width="166" height="30" rx="8" fill="#0B192C" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="14" y="19" fill="#38BDF8">https://argonmesh.com</text>
+
+    <rect x="178" y="0" width="174" height="30" rx="8" fill="#071F1A" stroke="#115E59" stroke-width="1"/>
+    <text x="192" y="19" fill="#34D399">Gate IQ 150 · 0 Findings</text>
+
+    <rect x="364" y="0" width="144" height="30" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="378" y="19" fill="#E2E8F0">12 Registry MCPs</text>
+
+    <rect x="520" y="0" width="146" height="30" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="534" y="19" fill="#E2E8F0">48+ Merged PRs</text>
+  </g>
+</svg>
