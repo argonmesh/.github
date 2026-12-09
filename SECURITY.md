@@ -30,4 +30,4 @@ We publicly credit researchers who responsibly disclose valid security issues:
 
 | Date | Researcher | Finding | Remediation |
 |---|---|---|---|
-| `2026-12-09` | **Limene Lokon** | `CWE-347` — `argonmesh-gate v1.0.0` checked signature byte lengths without cryptographic verification | Fixed in `v1.1.0` (`4c1f13c`, `5.7h` turnaround) with pure-Python RFC 8032 Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128f verification |
+| `2026-12-09` | **Independent Security Researcher (anonymous per researcher preference)** | `CWE-347` — `argonmesh-gate v1.0.0` checked signature byte lengths without cryptographic verification | Fixed in `v1.1.0` (`4c1f13c`, `5.7h` turnaround) with pure-Python RFC 8032 Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128f verification |
