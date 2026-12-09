@@ -1,7 +1,8 @@
-# ArgonMesh Engineering Support
+# Support & Technical Intake
 
-ArgonMesh operates a **100% written-first engineering model** so every architectural decision, bug report, and conformance check carries a reproducible audit trail:
+ArgonMesh operates as a written-first, asynchronous engineering organization (zero live sales calls).
 
-- **Bug Reports & Feature Requests:** Open a GitHub Issue on the target `argonmesh/*` repository with minimal reproduction output.
-- **Live Conformance Self-Check:** Run [`https://argonmesh.com/#scanner`](https://argonmesh.com/#scanner) (`Live HTTPS` or `Offline Clean-Room JSON`).
-- **Custom Integration & Protocol Audit Scope:** Submit a written scope packet at [`https://argonmesh.com/#charter`](https://argonmesh.com/#charter) or email `khoa@khoaphan.dev` (12-hour written engineering SLA).
+- **Bug Reports & Feature Requests**: Open an Issue in the relevant repository (`argonmesh-gate`, `argonmesh-proxy`, or `security-index`).
+- **Security Index Rescan / Opt-Out**: Use the structured Issue Form in [`argonmesh/security-index`](https://github.com/argonmesh/security-index/issues/new/choose).
+- **Private Security Vulnerabilities**: Use GitHub Private Vulnerability Reporting (GHSA) or email `security@argonmesh.com`.
+- **Enterprise B2B / B2A Audits & Conformance**: Visit [`https://argonmesh.com/index/`](https://argonmesh.com/index/) or email `security@argonmesh.com` with your target repository/endpoint URL.
