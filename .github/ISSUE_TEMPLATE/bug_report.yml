@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a reproducible defect in an ArgonMesh component
+labels: [bug]
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component and version
+      placeholder: argonmesh-gate v1.2.0 / argonmesh-proxy v1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Minimal commands, payload, or AgentCard URL. Do not paste secrets.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual behavior
+    validations:
+      required: true
