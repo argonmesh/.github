@@ -21,7 +21,7 @@ Before a tool leaks your API keys, silently mutates after install, or drains you
 
 | Product | Repo | What It Does For You |
 |---|---|---|
-| **1. Guard** *(Free)* | [`khoap1220-hue/mcp-tool-guard`](https://github.com/khoap1220-hue/mcp-tool-guard) | Offline `.mcp.json` & tool-poisoning scanner (`pip install argonmesh-mcp-guard`). Catches leaked keys, hidden instructions & rug-pull drift with zero bytes uploaded. |
+| **1. Guard** *(Free)* | [`argonmesh/mcp-tool-guard`](https://github.com/argonmesh/mcp-tool-guard) | Offline `.mcp.json` & tool-poisoning scanner (`pip install argonmesh-mcp-guard`). Catches leaked keys, hidden instructions & rug-pull drift with zero bytes uploaded. |
 | **2. Index** *(Free)* | [`argonmesh/security-index`](https://github.com/argonmesh/security-index) · [Live Cards](https://argonmesh.com/index/all/) | **717 passive public report cards** (`585` MCP + `132` A2A), **copy-paste Fix Kits**, static SVG badges, machine-readable [`leaderboard.json`](https://argonmesh.com/index/a2a/leaderboard.json), and **130 ranked external A2A endpoints** (first-party excluded; zero PQC penalty). |
 | **3. Shield** | [`argonmesh/argonmesh-gate`](https://github.com/argonmesh/argonmesh-gate) · [`argonmesh/argonmesh-proxy`](https://github.com/argonmesh/argonmesh-proxy) | Zero-dependency CI Gate (`SARIF 2.1.0`, `audit-mcp --harden-out`, `Ed25519` receipts/quote-lock) + self-hosted runtime spending firewall (`SQLite WAL` hard caps & refusal-loop breaker). |
 
