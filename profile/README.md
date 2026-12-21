@@ -1,54 +1,42 @@
 <p align="center">
   <a href="https://argonmesh.com">
-    <img src="https://raw.githubusercontent.com/argonmesh/.github/main/assets/argonmesh-banner.svg" alt="ArgonMesh — Institutional B2B, B2A & A2A Security Infrastructure" width="100%">
+    <img src="https://argonmesh.com/assets/logo-wordmark-dark.svg" alt="ArgonMesh — The Safety Lock for Every AI Agent" height="58">
   </a>
 </p>
 
+<h3 align="center">The safety lock for every AI agent — <strong>Guard · Index · Shield</strong>.</h3>
+
 <p align="center">
-  <a href="https://argonmesh.com/index/"><img src="https://img.shields.io/badge/Security_Index-437_Live_Audits-0ea5e9?style=flat-square" alt="Global Security Index"></a>
-  <a href="https://argonmesh.com/exchange/"><img src="https://img.shields.io/badge/Exchange-Verified_B2B%2FB2A%2FA2A-10b981?style=flat-square" alt="ArgonMesh Exchange"></a>
-  <a href="https://github.com/marketplace/actions/argonmesh-gate-a2a-hybrid-pqc-conformance"><img src="https://img.shields.io/badge/GitHub_Marketplace-argonmesh--gate%40v1-38bdf8?style=flat-square" alt="GitHub Marketplace"></a>
-  <a href="https://argonmesh.com/.well-known/jwks.json"><img src="https://img.shields.io/badge/PQC_JWS-Ed25519_%2B_SLH--DSA--SHA2--128f-22d3ee?style=flat-square" alt="FIPS 205 Hybrid PQC"></a>
+  <a href="https://argonmesh.com/index/a2a/"><img src="https://img.shields.io/badge/A2A_Leaderboard-130_External_(0_PQC_Penalty)-10b981?style=flat-square" alt="External A2A Leaderboard"></a>
+  <a href="https://argonmesh.com/index/all/"><img src="https://img.shields.io/badge/Security_Index-717_Live_Cards-0ea5e9?style=flat-square" alt="717 Live Security Report Cards"></a>
+  <a href="https://github.com/marketplace/actions/argonmesh-gate-a2a-hybrid-pqc-conformance"><img src="https://img.shields.io/badge/GitHub_Action-argonmesh--gate%40v1-38bdf8?style=flat-square" alt="GitHub Marketplace"></a>
+  <a href="https://argonmesh.com/security/#top10-audit-program"><img src="https://img.shields.io/badge/Top_10_Award-6--Gate_Opt--In_Audit-f59e0b?style=flat-square" alt="Top 10 Hard-Gated Deep Audit"></a>
 </p>
 
-**ArgonMesh** is the cryptographic security gate, open deterministic rating index, and verified exchange for **B2B engineering pipelines, B2A machine-callable APIs, and A2A autonomous agent networks**. Named after noble gas **Argon (`Ar-18`)** — zero reactive noise, zero synchronous sales theater, pure verifiable mechanism.
+Before a tool leaks your API keys, silently mutates after install, or drains your wallet in a retry loop — ArgonMesh gives **enterprises, AI agents, and vibe-coders** deterministic, offline-verifiable safety in under a minute.
 
 ---
 
-### 1. Drop-In GitHub Action & Security Tab SARIF (`argonmesh/argonmesh-gate`)
+### One Brand, Three Products
 
-Zero-dependency Python 3.10+ CLI & GitHub Marketplace Action verifying real **RFC 8032 Ed25519** and **NIST FIPS 205 `SLH-DSA-SHA2-128f`** signatures, SSRF confinement, prompt-poisoning DLP, and **SARIF 2.1.0** upload straight into GitHub's **Security → Code Scanning** tab:
-
-```yaml
-- uses: argonmesh/argonmesh-gate@v1
-  with:
-    target: https://your-agent.com/.well-known/agent-card.json
-    strict-v1: "true"
-    min-iq: "120"
-    sarif-file: argonmesh-gate.sarif
-
-- uses: github/codeql-action/upload-sarif@v3
-  if: always()
-  with:
-    sarif_file: argonmesh-gate.sarif
-```
-
----
-
-### 2. Core GitHub-Native Infrastructure
-
-| Repository / Surface | Model | Core Capability |
+| Product | Repo | What It Does For You |
 |---|---|---|
-| [`argonmesh/argonmesh-gate`](https://github.com/argonmesh/argonmesh-gate) · [Marketplace](https://github.com/marketplace/actions/argonmesh-gate-a2a-hybrid-pqc-conformance) | **B2B · A2A** | Zero-dependency Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128f verifier, `min-iq` CI gate, SARIF 2.1.0, Open Deterministic Rubric (`RUBRIC.md`) |
-| [`argonmesh/security-index`](https://github.com/argonmesh/security-index) · [Live Index](https://argonmesh.com/index/) | **B2B · B2A · A2A** | 100% passive read-only daily GitHub Actions audit across 437+ Official Anthropic MCP Registry servers & live A2A peers (zero pay-to-score) |
-| [ArgonMesh Exchange](https://argonmesh.com/exchange/) · [`/x402/bazaar`](https://a2a-live-node.khoap1220.workers.dev/x402/bazaar) | **B2A · A2A** | SSRF-gated live A2A peer onboarding (`POST /federation/announce`), ERC-8004 validation oracle, and Base Mainnet `x402` USDC settlement |
-| [`khoap1220-hue/mcp-tool-guard`](https://github.com/khoap1220-hue/mcp-tool-guard) · [12 Registry MCPs](https://argonmesh.com/products/) | **B2B · B2A** | 5-layer MCP tool-poisoning defense + 12 Official Anthropic MCP Registry servers (`1,437+` verified downloads) |
+| **1. Guard** *(Free)* | [`khoap1220-hue/mcp-tool-guard`](https://github.com/khoap1220-hue/mcp-tool-guard) | Offline `.mcp.json` & tool-poisoning scanner (`pip install argonmesh-mcp-guard`). Catches leaked keys, hidden instructions & rug-pull drift with zero bytes uploaded. |
+| **2. Index** *(Free)* | [`argonmesh/security-index`](https://github.com/argonmesh/security-index) · [Live Cards](https://argonmesh.com/index/all/) | **717 passive public report cards** (`585` MCP + `132` A2A), **copy-paste Fix Kits**, static SVG badges, machine-readable [`leaderboard.json`](https://argonmesh.com/index/a2a/leaderboard.json), and **130 ranked external A2A endpoints** (first-party excluded; zero PQC penalty). |
+| **3. Shield** | [`argonmesh/argonmesh-gate`](https://github.com/argonmesh/argonmesh-gate) · [`argonmesh/argonmesh-proxy`](https://github.com/argonmesh/argonmesh-proxy) | Zero-dependency CI Gate (`SARIF 2.1.0`, `audit-mcp --harden-out`, `Ed25519` receipts/quote-lock) + self-hosted runtime spending firewall (`SQLite WAL` hard caps & refusal-loop breaker). |
 
 ---
 
-### 3. Live Cryptographic Discovery & Operating Charter
+### Fair External A2A Leaderboard & Top 10 Opt-In Deep Audit
 
-- **Global Security Index:** https://argonmesh.com/index/ · **Verified Exchange:** https://argonmesh.com/exchange/
-- **A2A v1.0.1 Signed AgentCard (`IQ 150/150`):** https://argonmesh.com/.well-known/agent-card.json
-- **Hybrid Public Key Set (`Ed25519` + `SLH-DSA-SHA2-128f`):** https://argonmesh.com/.well-known/jwks.json
-- **Operating Charter (`0` Synchronous Meetings):** 100% written-first via GitHub Issues/PRs, GPG-signed commits, and 24/7 Edge D1 intake (`https://argonmesh.com/#intake` · `khoa@khoaphan.dev`).
+- **Submit your A2A endpoint (30s):** [Open A2A Listing Issue](https://github.com/argonmesh/security-index/issues/new?template=add-a2a-endpoint.yml)
+- **Top 10 Deep Audit Award (`1–2` free slots/month):** HackerOne-style white-box & isolated-sandbox coordinated disclosure (`A1–A8`, private GHSA, `CVSS v3.1`, unified patch diff, `90`-day window). Requires **all 6 Hard Gates** (`Rank #1–#10`, `Score >= 95/100`, JWS `signatures`, live `jwks.json`, `HSTS >= 1yr`, `M4=15/15 & M5=15/15`) + [written Opt-In Issue](https://github.com/argonmesh/security-index/issues/new?template=top10-deep-audit-optin.yml).
+- **Safe Harbor & CVD Policy:** https://argonmesh.com/security/#top10-audit-program
+
+---
+
+### Quick Links
+
+- **Website:** https://argonmesh.com · **A2A Leaderboard:** https://argonmesh.com/index/a2a/ · **All 717 Reports:** https://argonmesh.com/index/all/
+- **Open Rubric & Repro:** https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md
+- **Operating Charter:** 100% written async engineering via GitHub Issues/PRs, GPG-signed commits & `khoa@khoaphan.dev`.
