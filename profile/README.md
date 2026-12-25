@@ -31,6 +31,7 @@ Before a tool leaks your API keys, silently mutates after install, or drains you
 
 - **Submit your A2A endpoint (30s):** [Open A2A Listing Issue](https://github.com/argonmesh/security-index/issues/new?template=add-a2a-endpoint.yml)
 - **Top 10 Deep Audit Award (`1–2` free slots/month):** HackerOne-style white-box & isolated-sandbox coordinated disclosure (`A1–A8`, private GHSA, `CVSS v3.1`, unified patch diff, `90`-day window). Requires **all 6 Hard Gates** (`Rank #1–#10`, `Score >= 95/100`, JWS `signatures`, live `jwks.json`, `HSTS >= 1yr`, `M4=15/15 & M5=15/15`) + [written Opt-In Issue](https://github.com/argonmesh/security-index/issues/new?template=top10-deep-audit-optin.yml).
+- **Published Third-Party Advisory:** [`Lelu-ai/lelu` `GHSA-6ghm-pvrh-jwrp`](https://github.com/Lelu-ai/lelu/security/advisories/GHSA-6ghm-pvrh-jwrp) (`Medium`, `CWE-863` — patched in `engine 0.4.11` & `lelu-mcp 0.1.11`)
 - **Safe Harbor & CVD Policy:** https://argonmesh.com/security/#top10-audit-program
 
 ---
