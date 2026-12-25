@@ -1,6 +1,10 @@
 <p align="center">
   <a href="https://argonmesh.com">
-    <img src="https://argonmesh.com/assets/logo-wordmark-dark.svg" alt="ArgonMesh — The Safety Lock for Every AI Agent" height="58">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://argonmesh.com/assets/logo-wordmark-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://argonmesh.com/assets/logo-wordmark-dark.svg">
+      <img src="https://argonmesh.com/assets/logo-wordmark-dark.svg" alt="ArgonMesh — The Safety Lock for Every AI Agent" height="58">
+    </picture>
   </a>
 </p>
 
